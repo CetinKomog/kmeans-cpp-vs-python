@@ -1,0 +1,37 @@
+{
+  "_aciklama": "Raporun grup tarafından doldurulacak/değiştirilebilecek bilgileri. Değiştirdikten sonra: python report/build_report.py",
+  "universite_bolum": "Yıldız Teknik Üniversitesi – Matematik Mühendisliği Bölümü",
+  "ders": "MTM 4661 Nesneye Yönelik İleri Programlama",
+  "odev": "Araştırma Ödevi",
+  "baslik": "K-Means Kümeleme Uygulamasının C++ ve Python ile Nesne Yönelimli Gerçekleştirimi ve Karşılaştırmalı Performans Analizi",
+  "ogretim_uyesi": "Hayati Ünsal Özer",
+  "tarih": "16.12.2026",
+  "grup_uyeleri": [
+    {
+      "ad_soyad": "Mahmut Çetin Kömoğ",
+      "ogrenci_no": "24052633",
+      "katki": "C++ geliştirme: C++ sınıfları, Makefile, -O0/-O2 ve sanal çağrı (şablon/doğrudan) varyantları, Bölüm 3'teki C++ kod parçalarının açıklaması, kodun GitHub'a yüklenmesi"
+    },
+    {
+      "ad_soyad": "Çağrı Korkmaz",
+      "ogrenci_no": "21052029",
+      "katki": "Python geliştirme: saf Python sınıfları, __slots__ ve NumPy sürümleri, Bölüm 3'teki Python kod parçalarının açıklaması"
+    },
+    {
+      "ad_soyad": "Simay Sağman",
+      "ogrenci_no": "21052059",
+      "katki": "Ölçüm ve analiz: veri üretimi, ölçüm scriptleri, doğruluk kontrolü, ölçümlerin çalıştırılması, tablolar ve grafikler, Bölüm 4"
+    },
+    {
+      "ad_soyad": "Faruk Doğan",
+      "ogrenci_no": "23052608",
+      "katki": "Algoritma, literatür ve rapor: algoritmanın anlatımı, sözde kod ve diyagramlar, literatür taraması, Bölüm 1, 2 ve 5, raporun bütünlüğü, README"
+    }
+  ],
+  "github_baglantisi": "https://github.com/CetinKomog/kmeans-cpp-vs-python",
+  "_olcum_yeri_secenekleri": "claude_bulut: ölçümler Claude'un bulut Linux ortamında çalıştırıldı | grup_bilgisayari: ölçümler grup üyesinin kendi bilgisayarında çalıştırıldı",
+  "olcum_yeri": "grup_bilgisayari",
+  "bilgisayar_modeli": "Casper Excalibur dizüstü bilgisayar",
+  "ana_isletim_sistemi": "Windows",
+  "_onerilen_dagilim_tablosu_aciklama": "true: Bölüm 8'de önerilen görev dağılımı tablosu da gösterilir; false: gösterilmez (boş bırakılırsa grup bilgileri doluysa gösterilmez)"
+}

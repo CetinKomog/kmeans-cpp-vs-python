@@ -1,0 +1,6 @@
+config,loglog_slope_fit_time,loglog_slope_peak_rss,time_ratio_500k_over_10k,n_ratio,ns_per_distance_10k,ns_per_distance_500k
+cpp_O2,1.038,0.3616,58.37,50,1.884,2.199
+cpp_O0,0.9996,0.3594,50.15,50,19.57,19.63
+py_oop,0.9925,0.57,48.3,50,266.4,257.4
+py_slots,0.9893,0.4667,48.1,50,256.4,246.6
+py_numpy,1.076,0.4897,69.43,50,9.344,12.97

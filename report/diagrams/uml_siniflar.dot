@@ -1,0 +1,61 @@
+digraph UML {
+  graph [rankdir=BT, fontname="DejaVu Sans", nodesep=0.45, ranksep=0.7, pad=0.2, bgcolor="white"];
+  node  [shape=plain, fontname="DejaVu Sans", fontsize=10];
+  edge  [fontname="DejaVu Sans", fontsize=9, color="#444444"];
+
+  Point [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#f5f9ff">
+   <tr><td bgcolor="#dbe9fb"><b>Point</b></td></tr>
+   <tr><td align="left" balign="left">+ x : double<br/>+ y : double<br/>+ cluster : int = -1</td></tr>
+   <tr><td align="left" balign="left" sides="t">+ Point(x, y, cluster = -1)</td></tr>
+  </table>>];
+
+  DistanceMetric [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#fff7f2">
+   <tr><td bgcolor="#fde3d6">«soyut»<br/><b><i>DistanceMetric</i></b></td></tr>
+   <tr><td align="left" balign="left" sides="t"><i>+ distance(a : Point, b : Point) : double</i>  {soyut}<br/><i>+ name() : string</i>  {soyut}<br/>+ ~DistanceMetric()  {sanal}</td></tr>
+  </table>>];
+
+  Euclidean [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#ffffff">
+   <tr><td bgcolor="#eeeeee"><b>EuclideanDistance</b></td></tr>
+   <tr><td align="left" balign="left" sides="t">+ distance(a, b) : double<br/>    = √(dx² + dy²)<br/>+ name() : string</td></tr>
+  </table>>];
+
+  Manhattan [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#ffffff">
+   <tr><td bgcolor="#eeeeee"><b>ManhattanDistance</b></td></tr>
+   <tr><td align="left" balign="left" sides="t">+ distance(a, b) : double<br/>    = |dx| + |dy|<br/>+ name() : string</td></tr>
+  </table>>];
+
+  Cluster [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#f2fbf8">
+   <tr><td bgcolor="#d4f3ea"><b>Cluster</b></td></tr>
+   <tr><td align="left" balign="left">- centroid : Point<br/>- sumX, sumY : double<br/>- count : int</td></tr>
+   <tr><td align="left" balign="left" sides="t">+ reset()<br/>+ add(p : Point)<br/>+ updateCentroid()<br/>+ centroid() : Point<br/>+ size() : int</td></tr>
+  </table>>];
+
+  KMeans [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#fffbf0">
+   <tr><td bgcolor="#fcecc4"><b>KMeans</b></td></tr>
+   <tr><td align="left" balign="left">- k : int<br/>- iterations : int<br/>- seed : uint64<br/>- metric : DistanceMetric  (C++: unique_ptr)<br/>- clusters : Cluster[k]<br/>- inertia : double</td></tr>
+   <tr><td align="left" balign="left" sides="t">+ KMeans(k, iterations, metric, seed = 42)<br/>+ fit(points : Point[ ])<br/>+ centroids() : Point[ ]<br/>+ clusterSizes() : int[ ]<br/>+ inertia() : double<br/>- initCentroids(points)<br/>- assignStep(points)<br/>- updateStep()<br/>- computeInertia(points) : double</td></tr>
+  </table>>];
+
+  Lcg [label=<
+  <table border="1" cellborder="0" cellspacing="0" cellpadding="4" color="#444444" bgcolor="#ffffff">
+   <tr><td bgcolor="#eeeeee"><b>Lcg</b></td></tr>
+   <tr><td align="left" balign="left">- state : uint64</td></tr>
+   <tr><td align="left" balign="left" sides="t">+ next() : uint64<br/>chooseInitialIndices(n, k, seed)</td></tr>
+  </table>>];
+
+  Euclidean -> DistanceMetric [arrowhead=empty, arrowsize=1.2, label=" kalıtım"];
+  Manhattan -> DistanceMetric [arrowhead=empty, arrowsize=1.2];
+  KMeans -> DistanceMetric [dir=both, arrowtail=diamond, arrowhead=vee, taillabel="1", headlabel="1", label=" sahiplenir\n (çok biçimli)"];
+  KMeans -> Cluster [dir=both, arrowtail=diamond, arrowhead=vee, headlabel="K", labeldistance=2.2, labelangle=35, label=" içerir"];
+  Cluster -> Point [dir=both, arrowtail=diamond, arrowhead=vee, headlabel="1", label=" merkez"];
+  KMeans -> Point [style=dashed, arrowhead=vee, label=" kullanır\n (fit)"];
+  KMeans -> Lcg [style=dashed, arrowhead=vee, label=" kullanır"];
+  DistanceMetric -> Point [style=dashed, arrowhead=vee, label=" kullanır"];
+  {rank=same; Euclidean; Manhattan;}
+}

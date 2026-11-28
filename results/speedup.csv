@@ -1,0 +1,5 @@
+n,py_oop_over_cpp_O2,py_slots_over_cpp_O2,py_numpy_over_cpp_O2,cpp_O0_over_cpp_O2,py_oop_over_py_numpy,py_oop_over_cpp_O0,wall_py_oop_over_cpp_O2,read_py_oop_over_cpp_O2,rss_py_oop_over_cpp_O2
+10000,141.4,136.1,4.959,10.39,28.51,13.61,71.22,4.004,3.486
+50000,139.5,136.7,7.675,10.46,18.18,13.34,87.93,4.163,4.479
+100000,144.5,134.7,6.868,10.29,21.03,14.04,94.18,4.59,5.166
+500000,117,112.1,5.899,8.926,19.84,13.11,81.98,6.576,7.882

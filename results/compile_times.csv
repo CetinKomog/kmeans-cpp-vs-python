@@ -1,0 +1,19 @@
+lang,step,rep,wall_s,user_s,sys_s
+cpp,g++ -O0 derleme,1,1.4128,1.2679,0.1441
+cpp,g++ -O2 derleme,1,1.5858,1.4477,0.1378
+python,yorumlayıcı başlatma,1,0.0110,0.0098,0.0010
+python,bytecode derleme (compileall -f),1,0.0275,0.0210,0.0038
+python,paket import (kmeans_py),1,0.0122,0.0080,0.0040
+python,NumPy import,1,0.1543,0.2426,0.0110
+cpp,g++ -O0 derleme,2,1.2774,1.1341,0.1424
+cpp,g++ -O2 derleme,2,1.5053,1.3669,0.1377
+python,yorumlayıcı başlatma,2,0.0107,0.0076,0.0028
+python,bytecode derleme (compileall -f),2,0.0250,0.0218,0.0030
+python,paket import (kmeans_py),2,0.0114,0.0091,0.0020
+python,NumPy import,2,0.1322,0.2245,0.0070
+cpp,g++ -O0 derleme,3,1.2471,1.1146,0.1319
+cpp,g++ -O2 derleme,3,1.5974,1.4518,0.1452
+python,yorumlayıcı başlatma,3,0.0111,0.0089,0.0020
+python,bytecode derleme (compileall -f),3,0.0258,0.0205,0.0051
+python,paket import (kmeans_py),3,0.0115,0.0085,0.0028
+python,NumPy import,3,0.1379,0.2244,0.0130

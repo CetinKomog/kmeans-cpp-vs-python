@@ -1,0 +1,11 @@
+{
+  "python_version": "3.10.12",
+  "getsizeof_point": 48,
+  "getsizeof_point_slots": 56,
+  "getsizeof_float": 24,
+  "getsizeof_list_pointer": 8,
+  "traced_per_point": 207.99721,
+  "traced_per_point_slots": 111.99009,
+  "traced_per_float_in_list": 31.98952,
+  "small_int_cached": true
+}

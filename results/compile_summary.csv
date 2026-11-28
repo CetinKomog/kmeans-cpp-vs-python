@@ -1,0 +1,7 @@
+lang,step,wall_s_mean,wall_s_std,cpu_s_mean,reps
+cpp,g++ -O0 derleme,1.312,0.08823,1.312,3
+cpp,g++ -O2 derleme,1.563,0.05016,1.562,3
+python,yorumlayıcı başlatma,0.01093,0.0002082,0.0107,3
+python,bytecode derleme (compileall -f),0.0261,0.001277,0.02507,3
+python,paket import (kmeans_py),0.0117,0.0004359,0.01147,3
+python,NumPy import,0.1415,0.01147,0.2408,3
