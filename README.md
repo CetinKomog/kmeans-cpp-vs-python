@@ -102,7 +102,7 @@ Her iki program da sonucu tek satırlık JSON olarak yazar. Bu satırda okuma s�
 
 ## Yapay zeka kullanımı
 
-Bu projede Claude (Anthropic) yapay zeka asistanı kullanılmıştır. Kullanım alanları: kodun yazılması, ölçüm scriptlerinin hazırlanması ve çalıştırılması, grafiklerin üretilmesi ve rapor taslağının yazılması. Ayrıntılar raporun 6.2 bölümündedir.
+Bu projede kod tarafında Claude (Anthropic) yapay zeka asistanından yardım alınmıştır: C++ ve Python kodlarının yazılması, ölçüm ve grafik scriptlerinin hazırlanması, ölçümlerin çalıştırılması ve diyagramların çizilmesi. Rapor metni grup üyeleri tarafından yazılmıştır. Ayrıntılar raporun 6.2 bölümündedir.
 
 ## Ölçüm ortamı
 
