@@ -69,6 +69,8 @@ Raporu report/MTM4661_KMeans_CPP_Python_Rapor.docx dosyasına yazar.
 
 Rapordaki tüm sayılar results/ klasöründeki CSV dosyalarından otomatik alınır. Grup bilgileri (isimler, öğrenci numaraları, katkılar, GitHub bağlantısı, ölçümün nerede yapıldığı) report/report_config.json dosyasındadır. Bu dosyayı düzenleyip python report/build_report.py komutunu çalıştırmak raporu yeniden üretir.
 
+Not: report/ klasöründeki teslim edilen rapor (docx ve pdf), build_report.py çıktısı üzerinde elle yapılmış küçük metin düzeltmeleri içerir. python run_all.py ölçümleri çalıştırıldığı bilgisayarda yeniden yapar ve raporu yeniden üretir; bu durumda sayılar donanıma göre, bazı ifadeler de bu düzeltmeler olmadan farklı çıkabilir. Teslim edilen raporun dayandığı ölçümler results/ klasöründedir. Bu dosyalara ve rapora dokunmadan kodu denemek için python run_all.py --quick kullanılabilir; bu komut sonuçlarını yalnızca results/quick_test/ klasörüne yazar.
+
 Elle derleme ve çalıştırma
 
 C++
